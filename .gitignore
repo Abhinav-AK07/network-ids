@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+dataset.csv
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
